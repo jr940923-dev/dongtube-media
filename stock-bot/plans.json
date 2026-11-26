@@ -1,0 +1,30 @@
+{
+  "updated": "2026-11-26T11:52:51+09:00",
+  "plans": [
+    {
+      "id": "20261125-ADBE",
+      "symbol": "ADBE",
+      "name": "어도비",
+      "market": "US",
+      "exchange": "NASD",
+      "created": "20261125",
+      "expires": "20261211",
+      "reason": "12/9 장 마감 뒤 실적 발표 앞둠. 지난 4분기 조정이익의 약 10배로 2021년 고점 대비 약 67% 낮고, 자사주 매입으로 주식 수 약 6% 감소 예상",
+      "base_price": 232.08,
+      "tranches": {
+        "1": {
+          "type": "after_earnings",
+          "pre_date": "20261209",
+          "check_date": "20261210",
+          "max_drop": 0.05
+        },
+        "2": {
+          "limit": 220.5
+        },
+        "3": {
+          "limit": 208.9
+        }
+      }
+    }
+  ]
+}
